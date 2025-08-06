@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Kohls Test Suite">
+    <test name="Smoke Tests">
+        <classes>
+            <class name="com.kohls.automation.tests.LoginTest"/>
+            <class name="com.kohls.automation.tests.RegisterTest"/>
+            <class name="com.kohls.automation.tests.ProductSearchTest"/>
+            <class name="com.kohls.automation.tests.CartTest"/>
+            <class name="com.kohls.automation.tests.WishlistTest"/>
+            <class name="com.kohls.automation.tests.CheckoutTest"/>
+            <class name="com.kohls.automation.tests.PaymentTest"/>
+        </classes>
+    </test>
+</suite>

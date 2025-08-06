@@ -1,0 +1,8 @@
+com\kohls\automation\tests\WishlistTest.class
+com\kohls\automation\tests\ProductSearchTest.class
+com\kohls\automation\tests\CartTest.class
+com\kohls\automation\tests\package-info.class
+com\kohls\automation\tests\LoginTest.class
+com\kohls\automation\tests\RegisterTest.class
+com\kohls\automation\tests\CheckoutTest.class
+com\kohls\automation\tests\PaymentTest.class
